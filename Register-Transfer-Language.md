@@ -101,4 +101,11 @@ PC     ← AC          # jumps program counter to the address indicated by theAC
 ```
 
 ### JumpI X
-_Coming Soon_
+**JumpI X** uses the value at X as the address to jump to
+```
+MAR ← X
+MBR ← M[MAR]
+MAR ← MBR
+MBR ← M[MAR]
+PC  ← MBR
+```
