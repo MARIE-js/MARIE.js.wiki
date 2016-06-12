@@ -1,6 +1,7 @@
-Welcome to the MARIE.js wiki, these tutorial demonstrates how to code in MARIE. 
 
-The Current Tutorials on this wiki include:
+Welcome to the MARIE.js wiki, these tutorial demonstrates how to code in MARIE.
+
+# Available Tutorials 
 
 
 | Link        | Tutorial Description |
