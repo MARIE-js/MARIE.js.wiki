@@ -1,0 +1,53 @@
+# Introduction
+**Register Transfer Language** or **RTL** shows how the CPU (Assembler) works. Within the CPU there are many components including:
+
+- **AC** or _Accumulator_ : intermediatte data is stored within the AC
+- **PC** or _Program Counter_ : as the name suggests it counts the current position of the code, each line has it's own address
+- **MAR** or _Memory Access Register_ , **stores** or **fetches** the 'data' at the given address
+- **MBR** or _Memory Buffer Register_ , stores the data when being transferred
+- **IR** or _Information Register_
+
+Note that the end of each code, you will need to increment the **PC** by 1, so:
+```
+PC ← PC + 1
+```
+# RTL of MARIE Code
+
+## Load X
+**Load X** loads the value from address X into the **AC**
+```
+MAR ← X       # load X (address) into MAR
+MBR ← M[MAR]  # load value stored at address into MBR
+AC  ← MBR     # load value in MBR into AC
+```
+
+## Store X
+**Store X** stores the current value from the **AC** into address X
+```
+MAR    ← X    # load address into MAR
+MBR    ← AC   # load AC value into MBR
+M[MAR] ← MBR  # write MBR value into the Memory of the address indicated by the MAR
+```
+
+## Add X
+**Add X** adds the value stored at address X into **AC**
+```
+MAR ← X           # load X into MAR
+MBR ← M[MAR]      # load value stored at address X into MBR
+AC  ← AC + MBR    # add value in AC with MBR value and store it back into AC
+```
+
+## Subt X
+**Subt X** subtracts the value in AC with the value stored at address X
+```
+MAR ← X
+MBR ← M[MAR]
+AC  ← AC - MBR
+```
+
+## Jump X
+**Jump X** jumps to address X
+```
+PC ← X
+```
+
