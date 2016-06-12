@@ -1,3 +1,7 @@
+| Table of Contents  |
+| ---------------------- |
+| [Introduction](./#Introduction) |
+
 # Introduction
 **Register Transfer Language** or **RTL** shows how the CPU (Assembler) works. Within the CPU there are many components including:
 
@@ -61,4 +65,24 @@ MBR ← M[MAR]  # load value stored at address X into MBR
 MAR ← MBR     # load value back into MAR (MAR cant write itself)
 MBR ← M[MAR]  # load value stored at the address indicate by the value of address X
 AC  ← MBR     # Load value into AC.
+```
+
+### AddI X
+**AddI X** adds the value which is stored at address of the address X to the value in AC and stores it back into AC
+```
+MAR ← X            # load value X into MAR
+MBR ← M[MAR]       # load value stored at address X into MBR
+MAR ← MBR          # load value back into MAR (MAR cant write itself)
+MBR ← M[MAR]       # load value stored at the address indicate by the value of address X
+AC  ← MBR + AC     # Load value into AC
+```
+
+### SubtI X
+**SubtI X** subtracts the value which is stored at address of the address X to the value in AC and stores it back into AC
+```
+MAR ← X            # load value X into MAR
+MBR ← M[MAR]       # load value stored at address X into MBR
+MAR ← MBR          # load value back into MAR (MAR cant write itself)
+MBR ← M[MAR]       # load value stored at the address indicate by the value of address X
+AC  ← MBR + AC     # Load value into AC
 ```
