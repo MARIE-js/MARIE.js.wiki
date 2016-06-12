@@ -1,6 +1,7 @@
 | Table of Contents  |
 | ---------------------- |
-| [Introduction](./#Introduction) |
+| 1. [Introduction](./Register-Transfer-Language#Introduction) |
+| 2. [RTL of MARIE Code](./Register-Transfer-Language#RTL-of-MARIE-Code) |
 
 # Introduction
 **Register Transfer Language** or **RTL** shows how the CPU (Assembler) works. Within the CPU there are many components including:
