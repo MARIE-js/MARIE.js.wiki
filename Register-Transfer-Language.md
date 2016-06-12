@@ -78,11 +78,11 @@ AC  ← MBR     # Load value into AC.
 ### AddI X
 **AddI X** adds the value which is stored at address of the address X to the value in AC and stores it back into AC
 ```
-MAR ← X            # load value X into MAR
-MBR ← M[MAR]       # load value stored at address X into MBR
-MAR ← MBR          # load value back into MAR (MAR cant write itself)
-MBR ← M[MAR]       # load value stored at the address indicate by the value of address X
-AC  ← MBR + AC     # Load value into AC
+MAR ← X              # load value X into MAR
+MBR ← M[MAR]         # load value stored at address X into MBR
+MAR ← MBR            # load value back into MAR (MAR cant write itself)
+MBR ← M[MAR]         # load value stored at the address indicate by the value of address X
+AC  ← MBR + AC       # Load value into AC
 ```
 ### JnS X
 **JnS X** or Jumps and Stores: Stores PC at address X and jumps to X+1
