@@ -103,9 +103,9 @@ PC     ← AC          # jumps program counter to the address indicated by theAC
 ### JumpI X
 **JumpI X** uses the value at X as the address to jump to
 ```
-MAR ← X
-MBR ← M[MAR]
-MAR ← MBR
-MBR ← M[MAR]
-PC  ← MBR
+MAR ← X             # loads value X into MAR
+MBR ← M[MAR]        # loads value stored at address X into MBR
+MAR ← MBR           # loads value back into MAR
+MBR ← M[MAR]        # fetches the value at the address into MBR
+PC  ← MBR           # loads the value into PC
 ```
