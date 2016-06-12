@@ -5,6 +5,8 @@
 | 2.1 [Direct Addressing](./Register-Transfer-Language#direct-addressing) |
 | 2.2 [Indirect Addressing](./Register-Transfer-Language#indirect-addressing) |
 
+***
+
 # Introduction
 **Register Transfer Language** or **RTL** shows how the CPU (Assembler) works. Within the CPU there are many components including:
 
@@ -58,6 +60,9 @@ AC  ← AC - MBR
 ```
 PC ← X
 ```
+
+
+***
 
 ## Indirect Addressing
 ### LoadI X
