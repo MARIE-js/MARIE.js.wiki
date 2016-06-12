@@ -88,10 +88,10 @@ AC  ← MBR + AC       # Load value into AC
 **JnS X** or Jumps and Stores: Stores PC at address X and jumps to X+1
 ```
 MAR    ← X           # loads value X into MAR
-MBR    ← PC          # loads value of PC into MBR
+MBR    ← PC + 1      # loads value of PC into MBR
 M[MAR] ← MBR         # stores value in MBR into address of MAR
 AC     ← X + 1       # increments X by 1 and stores it into AC
-PC     ← AC          # jumps program counter to the address indicated by theAC
+PC     ← AC          # jumps program counter to the address indicated by the AC
 ```
 
 ### JumpI X
