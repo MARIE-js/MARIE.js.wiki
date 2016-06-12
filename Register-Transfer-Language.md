@@ -14,7 +14,7 @@
 - **PC** or _Program Counter_ : as the name suggests it counts the current position of the code, each line has it's own address
 - **MAR** or _Memory Access Register_ , **stores** or **fetches** the 'data' at the given address
 - **MBR** or _Memory Buffer Register_ , stores the data when being transferred
-- **IR** or _Information Register_
+- **IR** or _Instruction Register_
 
 Note that the end of each code, you will need to increment the **PC** by 1, so:
 ```
