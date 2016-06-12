@@ -1,5 +1,9 @@
-Welcome to the MARIE.js wiki!
+Welcome to the MARIE.js wiki, these tutorial demonstrates how to code in MARIE. 
 
-Current Tutorials include:
+The Current Tutorials on this wiki include:
 
-[A Simple Adder](https://github.com/MARIE-js/MARIE.js/wiki/A-Simple-Adder): _This tutorial demostrates simple commands in MARIE to construct a simple calculator_
+
+| Link        | Tutorial Description |
+| ------------- | ------------- |
+| [A Simple Adder](https://github.com/MARIE-js/MARIE.js/wiki/A-Simple-Adder)  | This tutorial demonstrates the use of simple commands in MARIE to construct a simple addition calculator  |
+| Content Cell  | Content Cell  |
