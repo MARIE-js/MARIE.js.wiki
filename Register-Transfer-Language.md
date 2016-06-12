@@ -89,3 +89,16 @@ MAR ← MBR          # load value back into MAR (MAR cant write itself)
 MBR ← M[MAR]       # load value stored at the address indicate by the value of address X
 AC  ← MBR + AC     # Load value into AC
 ```
+
+### JnS X
+**JnS X** or Jumps and Stores: Stores PC at address X and jumps to X+1
+```
+MAR    ← X           # loads value X into MAR
+MBR    ← PC          # loads value of PC into MBR
+M[MAR] ← MBR         # stores value in MBR into address of MAR
+AC     ← X + 1       # increments X by 1 and stores it into AC
+PC     ← AC          # jumps program counter to the address indicated by theAC
+```
+
+### JumpI X
+_Coming Soon_
