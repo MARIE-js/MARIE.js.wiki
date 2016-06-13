@@ -1,1 +1,1 @@
-MARIE.js Copyright (C) 2016 | Licensed under MIT
+Copyright © 2016 Jason Nguyen, Saurabh Joshi, Eric Jiang | Licensed under MIT
