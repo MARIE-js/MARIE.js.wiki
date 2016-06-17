@@ -1,6 +1,9 @@
 In MARIE, each instruction is 16 bits long with the first 4 bits representing the opcode
 
+So for a command say, <code>CLEAR</code>, the HEX Opcode is A or 1010 in binary so the command will look something like 1010............
+
 <hr>
+<h2>Code Table</h2>
 <table class="table">
                     <tr>
                         <th></th>
