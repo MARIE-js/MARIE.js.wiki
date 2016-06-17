@@ -2,4 +2,4 @@ MARIE ('Machine Architecture that is Really Intuitive and Easy') is a machine ar
 
 In simple idea, the MARIE assembly language is based off a CPU in the von Neumann Diagram as shown below.
 
-[http://4.bp.blogspot.com/-qOezpeFrg-M/Tgd-mjW2LFI/AAAAAAAAAKQ/Y1vC9prtP_M/s1600/02.GIF]
+!(http://4.bp.blogspot.com/-qOezpeFrg-M/Tgd-mjW2LFI/AAAAAAAAAKQ/Y1vC9prtP_M/s1600/02.GIF)
