@@ -1,6 +1,6 @@
 **Documentation**
 
-[MARIE Instructions](https://marie-js.github.io/MARIE.js/docs.html)
+[MARIE Instructions Set with Opcode](https://github.com/MARIE-js/MARIE.js/wiki/MARIE-Instruction-Set-(with-Opcodes))
 
 [Register Transfer Language (RTL)](https://github.com/MARIE-js/MARIE.js/wiki/Register-Transfer-Language)
 ***
