@@ -1,3 +1,5 @@
+[Home](https://github.com/MARIE-js/MARIE.js/wiki)
+
 **Documentation**
 
 [Introduction to MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Introduction-to-MARIE)
