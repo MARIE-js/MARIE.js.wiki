@@ -1,6 +1,11 @@
 
 Welcome to the MARIE.js wiki, these tutorials demonstrates how to code in MARIE.
 
+# Documentation
+| Link | Description |
+| ------------- | ------------- |
+| [Introduction to MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Introduction-to-MARIE)| A brief introduction to MARIE|
+
 # Available Tutorials 
 
 
