@@ -1,1 +1,2 @@
-Copyright © 2016 Jason Nguyen, Saurabh Joshi, Eric Jiang | This is wiki is licensed under MIT
+MARIE.js Wiki - Licensed under MIT
+Copyright © 2016 Jason Nguyen, Saurabh Joshi, Eric Jiang
