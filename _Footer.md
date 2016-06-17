@@ -1,1 +1,1 @@
-Copyright © 2016 Jason Nguyen, Saurabh Joshi, Eric Jiang | Licensed under MIT
+Copyright © 2016 Jason Nguyen, Saurabh Joshi, Eric Jiang | This is wiki is licensed under MIT
