@@ -12,12 +12,12 @@ In MARIE, each instruction is 16 bits long with the first 4 bits representing th
                         <td rowspan="4">Arithmetic</td>
                         <td>Add X</td>
                         <td>3</td>
-                        <td>AC ← AC + X</td>
+                        <td>Adds value in AC at address X into AC, AC ← AC + X</td>
                     </tr>
                     <tr>
                         <td>Subt X</td>
                         <td>4</td>
-                        <td>AC ← AC - X</td>
+                        <td>Subtracts value in AC at address X into AC, AC ← AC - X</td>
                     </tr>
                     <tr>
                         <td>AddI X</td>
