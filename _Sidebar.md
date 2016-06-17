@@ -9,6 +9,7 @@
 
 **Tutorials**
 
+[A Simple Adder](https://github.com/MARIE-js/MARIE.js/wiki/A-Simple-Adder)
 ***
 
 **API Documentation**
