@@ -1,5 +1,5 @@
 
-Welcome to the MARIE.js wiki, these tutorial demonstrates how to code in MARIE.
+Welcome to the MARIE.js wiki, these tutorials demonstrates how to code in MARIE.
 
 # Available Tutorials 
 
