@@ -16,4 +16,5 @@
 ***
 
 **MARIE.js Documentation**
-[Setup and Development](https://github.com/MARIE-js/MARIE.js/wiki/Setup-and-Deployment)
+
+[Setup and Development](https://github.com/MARIE-js/MARIE.js/wiki/Setup-and-Development)
