@@ -13,7 +13,7 @@
 
 **More Reading**
 
-[_The Essentials of Computer Organization and Architecture_)](https://junyours.files.wordpress.com/2012/07/computer-organization-and-architecture.pdf) - **Chapter 4.2**
+[_The Essentials of Computer Organization and Architecture](https://junyours.files.wordpress.com/2012/07/computer-organization-and-architecture.pdf)-**Chapter 4.2**
 
 ***
 
