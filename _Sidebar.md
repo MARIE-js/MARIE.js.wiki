@@ -12,6 +12,7 @@
 [Register Transfer Language (RTL)](https://github.com/MARIE-js/MARIE.js/wiki/Register-Transfer-Language)
 
 **More Reading**
+
 [Book](https://junyours.files.wordpress.com/2012/07/computer-organization-and-architecture.pdf)
 
 ***
