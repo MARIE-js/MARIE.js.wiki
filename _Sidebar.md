@@ -13,7 +13,7 @@
 
 **More Reading**
 
-[_The Essentials of Computer Organization and Architecture_](https://junyours.files.wordpress.com/2012/07/computer-organization-and-architecture.pdf)-**Chapter 4.2**
+[_The Essentials of Computer Organization and Architecture_](https://www.amazon.com/Essentials-Computer-Organization-Architecture/dp/1449600069)-**Chapter 4.2**
 
 ***
 
