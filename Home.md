@@ -15,3 +15,4 @@ Welcome to the MARIE.js wiki, these tutorials and documentation demonstrates how
 | Link        | Tutorial Description |
 | ------------- | ------------- |
 | [A Simple Adder](https://github.com/MARIE-js/MARIE.js/wiki/A-Simple-Adder)  | This tutorial demonstrates the use of simple commands in MARIE to construct a simple addition calculator  |
+| [Multiplication in MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Multiplication-in-MARIE) | Since there is no multiplication command in MARIE, we need to write one ourselves. This tutorial demonstrates how to write code to multiply two numbers |
