@@ -10,6 +10,10 @@
 [MARIE Instructions Set with Opcode](https://github.com/MARIE-js/MARIE.js/wiki/MARIE-Instruction-Set-(with-Opcodes))
 
 [Register Transfer Language (RTL)](https://github.com/MARIE-js/MARIE.js/wiki/Register-Transfer-Language)
+
+**More Reading**
+[Book](https://junyours.files.wordpress.com/2012/07/computer-organization-and-architecture.pdf)
+
 ***
 
 **Tutorials**
