@@ -1,5 +1,7 @@
 [Home](https://github.com/MARIE-js/MARIE.js/wiki)
 
+[Wiki License](https://github.com/MARIE-js/MARIE.js/wiki/License)
+
 ***
 **Documentation**
 
