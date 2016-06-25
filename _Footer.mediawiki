@@ -1,3 +1,3 @@
-<center>MARIE.js Wiki - Licensed under MIT</center>
+<center>MARIE.js Wiki | [License](https://github.com/MARIE-js/MARIE.js/wiki/License)</center>
 <br>
 <center>Copyright © 2016 Jason Nguyen, Saurabh Joshi, Eric Jiang</center>
