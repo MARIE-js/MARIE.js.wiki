@@ -10,3 +10,5 @@ So in MARIE we have a series of registers. These registers are shown below:
 - **MAR** or Memory Access Register , stores or fetches the 'data' at the given address
 - **MBR** or Memory Buffer Register , stores the data when being transferred
 - **IR** or Instruction Register
+
+MARIE Code can be found here: [https://github.com/MARIE-js/MARIE.js/wiki/MARIE-Instruction-Set-(with-Opcodes)](https://github.com/MARIE-js/MARIE.js/wiki/MARIE-Instruction-Set-(with-Opcodes)) and how the code is passed along the  register can be found here [https://github.com/MARIE-js/MARIE.js/wiki/Register-Transfer-Language](https://github.com/MARIE-js/MARIE.js/wiki/Register-Transfer-Language)
