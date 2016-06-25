@@ -20,6 +20,8 @@
 **Tutorials**
 
 [A Simple Adder](https://github.com/MARIE-js/MARIE.js/wiki/A-Simple-Adder)
+
+[Multiplication in MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Multiplication-in-MARIE)
 ***
 
 **MARIE.js Documentation**
