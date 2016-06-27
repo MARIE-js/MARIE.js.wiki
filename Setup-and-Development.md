@@ -1,4 +1,6 @@
-# Dependencies
+To setup and develop we recommend you use a Linux Distribution, we prefer **Ubuntu** but any would suffice.
+
+# Dependencies Required
 * npm
 * grunt.js
 * JRE 8 or Newer
