@@ -1,6 +1,15 @@
-In this demonstration we are going to do write a piece of code which assembles a simple addition calculator
+In this tutorial we are going to write a some code which assembles a simple addition calculator
 ***
-So we want to do is get user input and store into two variable. For this we are going to use: X and Y. A simple way to do this is:
+
+**Concepts**
+
+> _Variables_ in `MARIE` are in string, for example both the variables `X` and `value` work in MARIE. Variables are typically declared at the bottom of the code.
+
+
+> The instruction **INPUT** takes a user input and loads it into the `Accumulator` or `AC`
+
+***
+The main idea is to get the user to input two values and store it into two variables. So what we want to do is get user input and store into two the variable, in this we are going to use: X and Y. A simple way to do this is:
 ```
 INPUT
 Store X
@@ -33,60 +42,4 @@ Halt
 
 X, DEC 0
 Y, DEC 0
-```
-
-***
-
-In RTL this will look like:
-```
-MAR ← PC
-IR ← M[MAR]
-PC ← PC + 1
-Decoded opcode 5 as input
-IN ← 1
-AC ← IN
-MAR ← PC
-IR ← M[MAR]
-PC ← PC + 1
-Decoded opcode 2 as store
-MAR ← IR & FFF
-MBR ← AC
-M[MAR] ← MBR
-MAR ← PC
-IR ← M[MAR]
-PC ← PC + 1
-Decoded opcode 5 as input
-IN ← 2
-AC ← IN
-MAR ← PC
-IR ← M[MAR]
-PC ← PC + 1
-Decoded opcode 2 as store
-MAR ← IR & FFF
-MBR ← AC
-M[MAR] ← MBR
-MAR ← PC
-IR ← M[MAR]
-PC ← PC + 1
-Decoded opcode 1 as load
-MAR ← IR & FFF
-MBR ← M[MAR]
-AC ← MBR
-MAR ← PC
-IR ← M[MAR]
-PC ← PC + 1
-Decoded opcode 3 as add
-MAR ← IR & FFF
-MBR ← M[MAR]
-AC ← AC + MBR
-MAR ← PC
-IR ← M[MAR]
-PC ← PC + 1
-Decoded opcode 6 as output
-OUT ← AC
-MAR ← PC
-IR ← M[MAR]
-PC ← PC + 1
-Decoded opcode 7 as halt
------ halted -----
 ```
