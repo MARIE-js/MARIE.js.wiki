@@ -1,3 +1,10 @@
+# Concepts 
+> Indirect Code such as `LoadI`, `StoreI`, `JnS X` can be used for Subroutines.
+
+> Subroutines are typically written after the declaration of variables 
+
+***
+
 # Introduction
 ## Subroutines
 Subroutines are very similar to _functions_ in other languages they provide ways to call other methods within the stack. We can use `LoadI`, `JnS` and `Skipcond (num)`.
