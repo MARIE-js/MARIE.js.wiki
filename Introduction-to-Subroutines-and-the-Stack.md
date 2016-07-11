@@ -1,0 +1,1 @@
+Subroutines are very similar to _functions_ in other languages they provide ways to call other methods within the stack. We can use `LoadI`, `JnS` and `Skipcond (num)`.
