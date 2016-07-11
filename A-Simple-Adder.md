@@ -16,19 +16,21 @@ Store X
 INPUT
 Store Y
 ```
-This will store the user input into two variables: X and Y. For the purposes we recommend you set the input and output value types to **DEC** (Decimal) mode.
-Now, declare these variables into 'temporary' values, note that declaration is usually at the end of the code.
-```
-X, DEC 0
-Y, DEC 0
-```
-Now for the next step we are going to load a variable into the **AC** and Add the other value, output it and then halt the program, so:
+This will store the user input into two variables: X and Y. For the purposes we recommend you set the input and output value types to **DEC** (Decimal) mode.'
+
+The next part requires us to Load X into the AC, then Add Y, output it then Halt the program.
 ```
 Load X
 Add Y
 Output
 Halt
 ```
+Now, declare these variables into 'temporary' values, note that declaration is usually at the end of the code.
+```
+X, DEC 0
+Y, DEC 0
+```
+
 There we have it. The code should something like
 ```
 INPUT
