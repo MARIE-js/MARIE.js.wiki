@@ -9,7 +9,7 @@ In this tutorial we are going to write a some code which assembles a simple addi
 > The instruction **INPUT** takes a user input and loads it into the `Accumulator` or `AC`
 
 ***
-The main idea is to get the user to input two values and store it into two variables. In this case, the values that the user of the calculator inputs has to be stored into two variables, for this we are going to use: X and Y. A simple way to do this is:
+The main idea is to get the user to input two values and store it into two variables: X and Y. A simple way to do this is:
 ```
 INPUT
 Store X
