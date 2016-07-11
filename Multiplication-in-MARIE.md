@@ -19,7 +19,7 @@ INPUT
 Store Y
 ```
 The idea is we are going to add `X`, `Y` Times.
-
+For this code, we need to load the variable `num` into the accumulator, then adds `X` to it and stores it back into the variable `num`. Then it loads `Y` into the accumulator and subtracts 1 from it and stores it back into `Y`. Then it uses the `Skipcond 400` statement to check if Y is equal to 0. If it is it will 'Jump' over the `Jump loop` command and loads the number and outputs the result before halting.
 Now we are going to look at the main loop - this is because we need to check when `Y` is equal to 0. So the main loop will look something like:
 ```
 loop,    Load num
@@ -34,7 +34,7 @@ loop,    Load num
          Output
          Halt
 ```
-This code loads `num` into the accumulator, then adds `X` to it and stores it back into the variable `num`. Then it loads `Y` into the accumulator and subtracts 1 from it and stores it back into `Y`. Then it uses the `Skipcond 400` statement to check if Y is equal to 0. If it is it will 'Jump' over the `Jump loop` command and loads the number and outputs the result before halting.
+
 
 Now, we need to declare the variables. So:
 ```
