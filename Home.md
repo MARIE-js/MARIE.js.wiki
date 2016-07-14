@@ -1,5 +1,3 @@
-![logo](http://i.imgur.com/X6YC3eU.png)
-
 Welcome to the MARIE.js wiki, these tutorials and documentation demonstrates how to code in MARIE and how to implement MARIE.js. Note that there are currently 2 more Opcodes which can be freely implemented.
 
 # Documentation
@@ -19,3 +17,5 @@ Welcome to the MARIE.js wiki, these tutorials and documentation demonstrates how
 
 # Plagarism Notice
 **The code(s)/project provided in this repo is not endorsed by Monash University (Faculty of Information Technology) as it is used for teaching purposes. Please note that copying codes from this repository for assignments and other assessments without referencing will breach the University's Student Integrity Policy, the authors (@lorderikir, @jos0003 and @cyderize) is not held liable for these breaches. Please visit http://www.monash.edu.au/students/policies/academic-integrity.html about the Academic Integrity Policy at Monash University, or your universities Academic Integrity Policy for more information**
+
+![logo](http://i.imgur.com/X6YC3eU.png)
