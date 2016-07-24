@@ -24,6 +24,8 @@
 [Multiplication in MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Multiplication-in-MARIE)
 
 [Intro to Subroutines and the Stack](https://github.com/MARIE-js/MARIE.js/wiki/Introduction-to-Subroutines-and-the-Stack)
+
+[Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator)
 ***
 
 **MARIE.js Documentation**
