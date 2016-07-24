@@ -1,4 +1,4 @@
-Welcome to the MARIE.js wiki, these tutorials and documentation demonstrates how to code in MARIE and how to implement MARIE.js. Note that there are currently 2 more Opcodes which can be freely implemented.
+Welcome to the MARIE.js wiki, these tutorials and documentation demonstrates how to code in MARIE and how to implement MARIE.js. 
 
 # Documentation
 | Link | Description |
