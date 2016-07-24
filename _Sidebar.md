@@ -11,6 +11,8 @@
 
 [Register Transfer Language (RTL)](https://github.com/MARIE-js/MARIE.js/wiki/Register-Transfer-Language)
 
+[Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator)
+
 **More Reading**
 
 [_The Essentials of Computer Organization and Architecture_](https://www.amazon.com/Essentials-Computer-Organization-Architecture/dp/1449600069)-**Chapter 4.2**
@@ -25,7 +27,6 @@
 
 [Intro to Subroutines and the Stack](https://github.com/MARIE-js/MARIE.js/wiki/Introduction-to-Subroutines-and-the-Stack)
 
-[Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator)
 ***
 
 **MARIE.js Documentation**
