@@ -1,5 +1,7 @@
 _All contents on this wiki is licensed under the MIT License_
 
+_All media on this wiki is licensed under the CC BY-NC 4.0 License_
+
 
 # Wiki License
 
