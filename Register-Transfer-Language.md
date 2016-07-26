@@ -10,7 +10,7 @@
 # Introduction
 **Register Transfer Language** or **RTL** shows how the CPU (Assembler) works. Within the CPU there are many components including:
 
-- **AC** or _Accumulator_ : intermediatte data is stored within the AC
+- **AC** or _Accumulator_ : intermediate data is stored within the AC
 - **PC** or _Program Counter_ : as the name suggests it counts the current position of the code, each line has it's own address
 - **MAR** or _Memory Access Register_ , **stores** or **fetches** the 'data' at the given address
 - **MBR** or _Memory Buffer Register_ , stores the data when being transferred
