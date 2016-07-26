@@ -6,7 +6,7 @@ For example the instruction <code>CLEAR</code>, the Opcode is A in HEX and 1010 
 <h2>Code Table</h2>
 <table class="table">
                     <tr>
-                        <th></th>
+                        <th>Type</th>
                         <th>Instruction</th>
                         <th>Hex Opcode</th>
                         <th>Summary</th>
