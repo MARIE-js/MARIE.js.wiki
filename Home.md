@@ -15,7 +15,7 @@ Welcome to the MARIE.js wiki. Here we have documentation that explains how the M
 | ------------- | ------------- |
 | [A Simple Adder](https://github.com/MARIE-js/MARIE.js/wiki/A-Simple-Adder)  | This tutorial demonstrates the use of simple commands in MARIE to construct a simple addition calculator  |
 | [Multiplication in MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Multiplication-in-MARIE) | Since there is no multiplication command in MARIE, we need to write one ourselves. This tutorial demonstrates how to write code to multiply two numbers |
-| [Intro to Subroutines and the Stack](https://github.com/MARIE-js/MARIE.js/wiki/Introduction-to-Subroutines-and-the-Stack) | How to write subroutines and create your own memory stack. |
+| [Subroutines](https://github.com/MARIE-js/MARIE.js/wiki/Subroutines) | How to write subroutines |
 
 # Plagiarism Notice for Higher Education Students
 **The examples provided in this Wiki is not endorsed by Monash University (Faculty of Information Technology) as it is used for teaching purposes. Please note that copying codes from this wiki for assignments and other assessments without referencing and citation will breach the University's Student Integrity Policy, the authors (@lorderikir, @jos0003 and @cyderize) is not held liable for these breaches. Please visit http://www.monash.edu.au/students/policies/academic-integrity.html about the Academic Integrity Policy at Monash University, or your universities Academic Integrity Policy for more information**
