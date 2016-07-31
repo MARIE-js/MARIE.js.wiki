@@ -2,6 +2,8 @@
 
 [Wiki License](https://github.com/MARIE-js/MARIE.js/wiki/License)
 
+[Independent developers](https://github.com/MARIE-js/MARIE.js/wiki/Independent-developers)
+
 ***
 **Documentation**
 
