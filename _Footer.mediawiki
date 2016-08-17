@@ -1,3 +1,3 @@
 <center>MARIE.js Wiki | <a href="https://github.com/MARIE-js/MARIE.js/wiki/License">License</a></center>
 <br>
-<center>Copyright © 2016 Jason Nguyen, Saurabh Joshi, Eric Jiang</center>
+<center>Copyright © 2016 Jason Nguyen, Saurabh Joshi, Eric Jiang, Felix Salim</center>
