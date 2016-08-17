@@ -69,7 +69,7 @@ For example the instruction <code>CLEAR</code>, the Opcode is A in HEX and 1010 
                         <td rowspan="2">Subroutine</td>
                         <td>JnS X</td>
                         <td>0</td>
-                        <td>Jumps and Store: Stores PC at address X and jumps to X+1</td>
+                        <td>Jumps and Store: Stores value of PC at address X then increments PC to X+1</td>
                     </tr>
                     <tr>
                         <td>JumpI X</td>
