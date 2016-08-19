@@ -19,4 +19,5 @@ Welcome to the MARIE.js wiki. Here we have documentation that explains how the M
 
 # Plagiarism Notice for Higher Education Students
 The examples provided in this Wiki is not endorsed by Monash University (Faculty of Information Technology) or any other University as it is primarily used for teaching purposes. Please note that copying codes from this wiki or books for assignments and other assessments without referencing and citation will breach the University's Student Integrity Policy, the authors (Jason Nyugen, Eric Jiang, Saurabh Joshi and Felix Salim) is not liable for these breaches. For further information, please visit http://www.monash.edu.au/students/policies/academic-integrity.html about the Academic Integrity Policy at Monash University, or your universities Academic Integrity Policy for more information
+
 ![logo](http://i.imgur.com/X6YC3eU.png)
