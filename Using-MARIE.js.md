@@ -2,6 +2,10 @@
 To change default settings, go to `Edit → Preferences`
 ![](http://i.imgur.com/WThN6jL.gif)
 
+# Opening Examples
+To open an example, add `?<example>` to the end of the URL
+![](http://i.imgur.com/oIGjCeK.gif)
+
 # Debugging Tools
 ## Using Breakpoints
 Add breakpoints to the side and step through code, pausing at breakpoints and check if values are expected.
