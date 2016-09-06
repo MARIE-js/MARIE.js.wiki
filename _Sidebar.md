@@ -15,6 +15,8 @@
 
 [Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator)
 
+[Using MARIE.js](https://github.com/MARIE-js/MARIE.js/wiki/Using-MARIE.js)
+
 **More Reading**
 
 [_The Essentials of Computer Organization and Architecture_](https://www.amazon.com/Essentials-Computer-Organization-Architecture/dp/1449600069)-**Chapter 4.2**
