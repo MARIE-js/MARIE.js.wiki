@@ -18,3 +18,6 @@ Same as above, but using step-back as well to further debug the code
 # Use of Control Bar
 ## Using Microstep Button
 ![](http://i.imgur.com/V5EEBPc.gif)
+
+# Submitting Bugs
+![](http://i.imgur.com/5Ce36nD.gif)
