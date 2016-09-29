@@ -1,6 +1,8 @@
 # Introduction
 To use various Google Features within MARIE.js you'll need first to give authorisation over the API, all you need to login and allow authorisation through the use of our app. 
 
+Also note that when you want to update the code through MARIE.js, you'll need to re-open the code everytime you reopen MARIE.js, this is for security purposes. And click 'Save to Drive'
+
 # Allowing Access to Google Drive and Profile
 ![](http://i.imgur.com/IfNraMC.gif)
 
