@@ -19,6 +19,8 @@
 
 [Using Google Features](https://github.com/MARIE-js/MARIE.js/wiki/Using-Various-Google-Features)
 
+[Simulator Errors](https://github.com/MARIE-js/MARIE.js/wiki/Simulator-Errors)
+
 **More Reading**
 
 [_The Essentials of Computer Organization and Architecture_](https://www.amazon.com/Essentials-Computer-Organization-Architecture/dp/1449600069)-**Chapter 4.2**
