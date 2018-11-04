@@ -99,7 +99,5 @@ PC     ← AC          # jumps program counter to the address indicated by the A
 ```
 MAR ← X             # loads value X into MAR
 MBR ← M[MAR]        # loads value stored at address X into MBR
-MAR ← MBR           # loads value back into MAR
-MBR ← M[MAR]        # fetches the value at the address into MBR
 PC  ← MBR           # loads the value into PC
 ```
