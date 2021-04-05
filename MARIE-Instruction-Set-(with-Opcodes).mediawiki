@@ -78,14 +78,15 @@ For example the instruction <code>CLEAR</code>, the Opcode is A in HEX and 1010 
                     </tr>
                     <tr>
                         <td rowspan="2">Indirect Addressing</td>
-                        <td>StoreI</td>
+                        <td>LoadI</td>
                         <td>D</td>
-                        <td>Stores value in AC at the indirect address.<br>e.g. StoreI addresspointer<br>Gets value from addresspointer, stores the AC value into the address</td>
+                        <td>Loads value from indirect address into AC<br>e.g. LoadI addresspointer<br>Gets address value from addresspointer, loads value at the address into AC</td>
                     </tr>
                     <tr>
-                        <td>LoadI</td>
+
+                        <td>StoreI</td>
                         <td>E</td>
-                        <td>Loads value from indirect address into AC<br>e.g. LoadI addresspointer<br>Gets address value from addresspointer, loads value at the address into AC</td>
+                        <td>Stores value in AC at the indirect address.<br>e.g. StoreI addresspointer<br>Gets value from addresspointer, stores the AC value into the address</td>
                     </tr>
                     <tr>
                         <td></td>
