@@ -1,8 +1,3 @@
-# Plagiarism Notice for Higher Education Students
-The examples provided in this Wiki are not endorsed by Monash University (Faculty of Information Technology) or any other University as it is primarily used for educational purposes. Please note that copying codes from this wiki or books for assessments without proper referencing and citing the original content will breach the University's Student Integrity Policy, the authors (Jason Nguyen, Eric Jiang, Saurabh Joshi and Felix Salim) are not liable for these breaches. For further information, please visit http://www.monash.edu.au/students/policies/academic-integrity.html about the Academic Integrity Policy at Monash University, or your universities Academic Integrity Policy for more information.
-
----
-
 Welcome to the MARIE.js wiki. Here we have documentation that explains how the MARIE CPU works, and we provide tutorials on how to code in MARIE.
 
 # Documentation
