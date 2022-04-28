@@ -66,13 +66,14 @@ There are three wires to tell the ALU what kind of operation it needs to perform
 
 | Operation | Opcode | Active Wires | RTL |
 |-----------|--------|--------------|-----|
-| Addition | 001 | `A0` | `AC ← AC + MBR` |
-| Subtraction | 010 | `A1` | `AC ← AC - MBR` |
+| Subtraction | 001 | `A0` | `AC ← AC - MBR` |
+| Addition | 010 | `A1` | `AC ← AC + MBR` |
 | Clear | 011 | `A1 A0` | `AC ← 0` |
-| Increment PC if AC is negative | 100 | `A2` | `AC < 0?` If so then `PC ← PC + 1` |
-| Increment PC if AC is zero | 101 | `A2 A0` | `AC = 0?` If so then `PC ← PC + 1` |
-| Increment PC if AC is positive | 110 | `A2 A1` | `AC > 0?` If so then `PC ← PC + 1` |
-| Increment PC | 111 | `A2 A1 A0` | `PC ← PC + 1` |
+| Increment PC | 100 | `A2` | `PC ← PC + 1` |
+| Increment PC if AC is negative | 101 | `A2 A0` | `AC < 0?` If so then `PC ← PC + 1` |
+| Increment PC if AC is zero | 110 | `A2 A1` | `AC = 0?` If so then `PC ← PC + 1` |
+| Increment PC if AC is positive | 111 | `A2 A1 A0` | `AC > 0?` If so then `PC ← PC + 1` |
+
 
 ## Data bus
 The data bus is 16 bits long, and is used for transferring data (which may hold memory addresses) between registers and/or the memory. It is connected to all registers as well as the memory.
