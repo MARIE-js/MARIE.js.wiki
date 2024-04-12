@@ -15,6 +15,8 @@
 
 [Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator)
 
+[Display](https://github.com/MARIE-js/MARIE.js/wiki/Display)
+
 [Using MARIE.js](https://github.com/MARIE-js/MARIE.js/wiki/Using-MARIE.js)
 
 [Using Google Features](https://github.com/MARIE-js/MARIE.js/wiki/Using-Various-Google-Features)
