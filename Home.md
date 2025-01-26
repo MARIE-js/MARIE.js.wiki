@@ -5,6 +5,7 @@ Welcome to the MARIE.js wiki. Here we have documentation that explains how the M
 | ------------- | ------------- |
 | [Introduction to MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Introduction-to-MARIE)| A brief introduction to MARIE|
 | [MARIE Codes](https://github.com/MARIE-js/MARIE.js/wiki/MARIE-Instruction-Set-(with-Opcodes)) | Shows all MARIE commands to be used |
+| [Labels](https://github.com/MARIE-js/MARIE.js/wiki/Labels) | Labels allow you to refer to memory cells |
 | [Register Transfer Language](https://github.com/MARIE-js/MARIE.js/wiki/Register-Transfer-Language) | This documentation shows different MARIE codes in Register Transfer Language - shows how the CPU handles each command   |
 | [Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator) | The datapath is used for illustrating how instructions are executed in the MARIE simulator. |
 | [Display](https://github.com/MARIE-js/MARIE.js/wiki/Display) | 15-bit RGB 16x16 output display |
