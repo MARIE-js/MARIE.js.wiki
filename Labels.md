@@ -4,4 +4,4 @@ There are three purposes for labels:
 
 1. Refer to a single value. For example, `One, DEC 1` and `ADD One`
 2. Refer to instructions to jump to. For example `Loop, Load X` and `Jump Loop`
-3. Refer to an array of values. This can be done by using `ADR <label>`. For example, `X, DEC 42` stores the first element of an array, and `Y, ADR X` allows you to store memory address of label X in Y.
+3. Refer to an array of values. This can be done by using `ADR <label>`. For example, `StartOfArray, DEC 42` stores the first element of an array, and `ArrayPointer, ADR StartOfArray` allows you to store memory address of label `StartOfArray` in `ArrayPointer`.
