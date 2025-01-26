@@ -11,6 +11,8 @@
 
 [MARIE Instructions Set with Opcode](https://github.com/MARIE-js/MARIE.js/wiki/MARIE-Instruction-Set-(with-Opcodes))
 
+[Labels](https://github.com/MARIE-js/MARIE.js/wiki/Labels)
+
 [Register Transfer Language (RTL)](https://github.com/MARIE-js/MARIE.js/wiki/Register-Transfer-Language)
 
 [Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator)
