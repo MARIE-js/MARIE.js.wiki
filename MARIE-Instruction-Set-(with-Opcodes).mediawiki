@@ -12,15 +12,15 @@ For example the instruction <code>CLEAR</code>, the Opcode is A in HEX and 1010 
                         <th>Summary</th>
                     </tr>
                     <tr>
-                        <td rowspan="4">Arithmetic</td>
+                        <td rowspan="3">Arithmetic</td>
                         <td>Add X</td>
                         <td>3</td>
-                        <td>Adds value in AC at address X into AC, AC ← AC + X</td>
+                        <td>Adds value in AC at address X into AC, AC ← AC + M[X]</td>
                     </tr>
                     <tr>
                         <td>Subt X</td>
                         <td>4</td>
-                        <td>Subtracts value in AC at address X into AC, AC ← AC - X</td>
+                        <td>Subtracts value in AC at address X into AC, AC ← AC - M[X]</td>
                     </tr>
                     <tr>
                         <td>AddI X</td>
@@ -28,15 +28,19 @@ For example the instruction <code>CLEAR</code>, the Opcode is A in HEX and 1010 
                         <td>Add Indirect: Use the value at X as the actual address of the<br>data operand to add to AC</td>
                     </tr>
                     <tr>
-                        <td>Clear</td>
-                        <td>A</td>
-                        <td>AC ← 0</td>
-                    </tr>
-                    <tr>
-                        <td rowspan="2">Data Transfer</td>
+                        <td rowspan="4">Data Transfer</td>
                         <td>Load X</td>
                         <td>1</td>
                         <td>Loads Contents of Address X into AC</td>
+                    </tr>
+                    <tr>
+                        <td>LoadImmi X</td>
+                        <td rowspan="2">A</td>
+                        <td>Load Immediate: Load the 12-bit unsigned value X into the AC, AC ← X</td>
+                    </tr>
+                    <tr>
+                        <td>Clear</td>
+                        <td>Alias for LoadImmi 0, AC ← 0</td>
                     </tr>
                     <tr>
                         <td>Store X</td>
@@ -63,13 +67,13 @@ For example the instruction <code>CLEAR</code>, the Opcode is A in HEX and 1010 
                     <tr>
                         <td>Skipcond (C)</td>
                         <td>8</td>
-                        <td>Skips the next instruction based on C: if (C) = <br><br>- 000: Skips if AC &lt; 0<br>- 400: Skips if AC = 0<br>- 800: Skips if AC &gt; 0</td>
+                        <td>Skips the next instruction based on C: if (C) = <br><br>- 000: Skips if AC &lt; 0<br>- 400: Skips if AC = 0<br>- 800: Skips if AC &gt; 0<br>- 0C00: Skips if AC &ne; 0</td>
                     </tr>
                     <tr>
                         <td rowspan="2">Subroutine</td>
                         <td>JnS X</td>
                         <td>0</td>
-                        <td>Jumps and Store: Stores value of PC at address X then increments PC to X+1</td>
+                        <td>Jumps and Store: Stores value of PC at address X then jumps to X+1</td>
                     </tr>
                     <tr>
                         <td>JumpI X</td>
