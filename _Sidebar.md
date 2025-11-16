@@ -17,7 +17,7 @@
 
 [Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator)
 
-[Display](https://github.com/MARIE-js/MARIE.js/wiki/Display)
+[Display Peripheral](https://github.com/MARIE-js/MARIE.js/wiki/Display-Peripheral)
 
 [Using MARIE.js](https://github.com/MARIE-js/MARIE.js/wiki/Using-MARIE.js)
 
