@@ -1,3 +1,5 @@
+![logo](http://i.imgur.com/X6YC3eU.png)
+
 Welcome to the MARIE.js wiki. Here we have documentation that explains how the MARIE CPU works, and we provide tutorials on how to code in MARIE.
 
 # Documentation
@@ -20,6 +22,6 @@ Welcome to the MARIE.js wiki. Here we have documentation that explains how the M
 | [Multiplication in MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Multiplication-in-MARIE) | Since there is no multiplication command in MARIE, we need to write one ourselves. This tutorial demonstrates how to write code to multiply two numbers |
 | [Subroutines](https://github.com/MARIE-js/MARIE.js/wiki/Subroutines) | How to write subroutines |
 
-
-
-![logo](http://i.imgur.com/X6YC3eU.png)
+# Resources
+- [How do CPUs Work? The Engineering that Runs the Digital World 🛠️⚙️💻
+(YouTube video)](https://www.youtube.com/watch?v=16zrEPOsIcI)
