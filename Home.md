@@ -12,7 +12,6 @@ Welcome to the MARIE.js wiki. Here we have documentation that explains how the M
 | [Datapath Simulator](https://github.com/MARIE-js/MARIE.js/wiki/Datapath-Simulator) | The datapath is used for illustrating how instructions are executed in the MARIE simulator. |
 | [Display Peripheral](https://github.com/MARIE-js/MARIE.js/wiki/Display-Peripheral) | 15-bit RGB 16x16 output display |
 | [Using MARIE.js](https://github.com/MARIE-js/MARIE.js/wiki/Using-MARIE.js) | How to use various features in MARIE.js |
-| [Using Google Features](https://github.com/MARIE-js/MARIE.js/wiki/Using-Various-Google-Features) | How to use all the Google Integrated Features within MARIE.js |
 # Available Tutorials 
 
 
