@@ -1,10 +1,8 @@
-# Changing Default Settings
-To change default settings, go to `Edit → Preferences`
-![](http://i.imgur.com/WThN6jL.gif)
+# Theme
+To change between themes, click the palette icon.
 
 # Opening Examples
-To open an example, add `?<example>` to the end of the URL
-![](http://i.imgur.com/oIGjCeK.gif)
+To open an example, click Examples from the menu bar, then choose which example to open.
 
 # Debugging Tools
 ## Using Breakpoints
@@ -20,4 +18,4 @@ Same as above, but using step-back as well to further debug the code
 ![](http://i.imgur.com/V5EEBPc.gif)
 
 # Submitting Bugs
-![](http://i.imgur.com/5Ce36nD.gif)
+Submit bugs by opening GitHub issues.
