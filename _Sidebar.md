@@ -38,9 +38,3 @@
 [Multiplication in MARIE](https://github.com/MARIE-js/MARIE.js/wiki/Multiplication-in-MARIE)
 
 [Subroutines](https://github.com/MARIE-js/MARIE.js/wiki/Subroutines)
-
-***
-
-**MARIE.js Documentation**
-
-[Setup and Development](https://github.com/MARIE-js/MARIE.js/wiki/Setup-and-Development)
