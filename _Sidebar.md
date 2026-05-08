@@ -21,8 +21,6 @@
 
 [Using MARIE.js](https://github.com/MARIE-js/MARIE.js/wiki/Using-MARIE.js)
 
-[Using Google Features](https://github.com/MARIE-js/MARIE.js/wiki/Using-Various-Google-Features)
-
 [Simulator Errors](https://github.com/MARIE-js/MARIE.js/wiki/Simulator-Errors)
 
 **More Reading**
