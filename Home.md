@@ -22,5 +22,6 @@ Welcome to the MARIE.js wiki. Here we have documentation that explains how the M
 | [Subroutines](https://github.com/MARIE-js/MARIE.js/wiki/Subroutines) | How to write subroutines |
 
 # Resources
+- [*The Essentials of Computer Organization and Architecture*](https://www.amazon.com/Essentials-Computer-Organization-Architecture/dp/1449600069) - Chapter 4.2
 - [How do CPUs Work? The Engineering that Runs the Digital World 🛠️⚙️💻
 (YouTube video)](https://www.youtube.com/watch?v=16zrEPOsIcI)
